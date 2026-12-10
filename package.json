@@ -22,11 +22,11 @@
         "cyanmycelium"
     ],
     "engines": {
-        "node": ">=20.11.0"
+        "node": ">=20.19.0"
     },
     "sideEffects": false,
     "bin": {
-        "mcp-open-api": "./dist/bin.js"
+        "mcp-open-api": "dist/bin.js"
     },
     "main": "./dist/index.js",
     "types": "./dist/index.d.ts",
@@ -88,7 +88,7 @@
         "@cyanmycelium/mcp-uns": "^0.1.0",
         "@noble/hashes": "^2.4.0",
         "ajv": "^8.20.0",
-        "re2js": "^2.8.6",
+        "re2js": "^2.8.7",
         "yaml": "^2.9.1"
     }
 }

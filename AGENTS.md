@@ -64,7 +64,7 @@ Some documentation sections describe planned features. Confirm functionality in 
 
 ## 4. Local development
 
-Use Node 22, as in CI. The package declares a minimum of 20.11 for the compiler alone; the host with provider authentication requires Node 22 or later.
+Use Node 22, as in CI. The package declares a minimum of 20.19.0 for the compiler alone; the host with provider authentication requires Node 22 or later.
 
 ```sh
 npm ci

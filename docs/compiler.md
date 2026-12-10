@@ -309,7 +309,7 @@ The native `re2` module is faster, but it was ruled out because of what it costs
 
 | | native `re2` | `re2js` |
 | --- | --- | --- |
-| Node versions | 22 and later only, whereas the broker supports Node 20 | all |
+| Node versions | 22 and later only, whereas the broker supports Node 20 | 20 and later |
 | installation | downloads a binary from GitHub during `npm install`, otherwise compiles it with `node-gyp` (Python and a C++ compiler, Visual Studio Build Tools on Windows) | pure JavaScript |
 | offline, behind a proxy, or `--ignore-scripts` | no binary, or compilation failure | nothing special |
 | integrity | the downloaded binary escapes the lockfile hash, and `re2` 1.24.1 publishes no hash: nothing verifies it, apart from TLS | covered by the lockfile hash, like any package |

@@ -111,7 +111,7 @@ Design: [docs/binding.md](docs/binding.md) and [docs/compiler.md](docs/compiler.
 
 ## Requirements
 
-- Node.js 22 or later for the host (a provider secret travels in a WebSocket handshake header); 20.11 for the compiler alone.
+- Node.js 22 or later for the host (a provider secret travels in a WebSocket handshake header); 20.19.0 or later for the compiler alone.
 - An mcp-broker, 1.7.0 or later for the standalone host; 1.10.0 or later for deployment through `plugins[]`. Development and integration tests use 1.10.0 or later.
 - For the page: a browser with Ed25519 in WebCrypto (current Chrome, Edge, Firefox, Safari).
 
