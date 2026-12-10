@@ -1,6 +1,6 @@
 {
     "name": "@cyanmycelium/mcp-open-api",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "description": "Turns an OpenAPI spec into an mcp-broker slot: a declarative slot definition, validated and published by a Tier 4 operator, governed by the broker.",
     "type": "module",
     "license": "Apache-2.0",
